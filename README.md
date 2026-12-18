@@ -32,7 +32,7 @@ Feito em **HTML, CSS e JavaScript puros**, sem framework e sem build, publicado 
 | 🛠️ | **Projetos** | `$ ls ~/projetos` | Fermenta, Pibot, Mapeamento LiDAR 2D e Chat com IA |
 | 📓 | **Blog** | `$ cat README.madu` | o blog que vem aí, organizado como um sistema de arquivos Linux |
 | 📦 | **Ferramentas** | `$ apt list --installed` | a stack de desenvolvimento e de infra |
-| 💌 | **Contato** | `$ exit` | e-mail, LinkedIn, GitHub e CV |
+| 💌 | **Contato** | `$ exit` | e-mail, LinkedIn e GitHub |
 
 <div align="center">
 <img src="docs/sobre.png" alt="A seção Sobre, com a tirinha de fotos e o terminal interativo" width="820">
@@ -93,7 +93,6 @@ docs/                 as imagens deste README
 | um texto | `index.html` |
 | a imagem de um projeto | os arquivos `assets/img/proj-*.webp` (proporção 2:1, por exemplo 1280×640) |
 | o link de um projeto | o `href` do card, procurando por `class="card` no `index.html` |
-| o link do CV | coloque o PDF em `assets/` e aponte o botão **baixar CV** para ele (hoje está `href="#"`) |
 | os comandos do terminal | o objeto `saidas` em `assets/js/main.js` |
 | as frases da faixa | as `<span>` dentro de `.marquee` no `index.html` |
 | as palavras que se digitam no início | a lista `focos` em `assets/js/main.js` |
