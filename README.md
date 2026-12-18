@@ -44,7 +44,7 @@ Feito em **HTML, CSS e JavaScript puros**, sem framework e sem build, publicado 
 Dá para digitar de verdade. Experimente `help`, `whoami`, `ls`, `stack`, `contato`, `sudo` e `clear`. Os botões embaixo rodam os comandos com um clique.
 
 ### 🔊 Os efeitos sonoros
-Ficam desligados por padrão, e o botão **ligar som** no topo acende. São sons sintetizados na hora com a Web Audio API, sem nenhum arquivo de áudio: um *pop* nos botões, um *tick* nos links, o barulho de teclado no terminal e um clique de câmera nas polaroids.
+Já vêm ligados, e o botão **som ligado** no topo desliga quando você quiser. Como o navegador só libera áudio depois da primeira interação, eles começam a tocar a partir do primeiro clique ou tecla. São sons sintetizados na hora com a Web Audio API, sem nenhum arquivo de áudio: um *pop* nos botões, um *tick* nos links, o barulho de teclado no terminal e um clique de câmera nas polaroids.
 
 ### 🖼️ As polaroids
 Cada foto fica pendurada num varal com um prendedor. Quando o mouse passa por cima, ela se endireita e sobe um pouquinho.
@@ -61,7 +61,7 @@ Cada card mostra o projeto de verdade: o print da Fermenta, a foto do Pibot, a v
 </div>
 
 ### ♿ Acessibilidade e movimento
-Quem ativa *reduzir movimento* no sistema vê o site sem animações. Os botões têm foco visível, as fotos têm texto alternativo e o som nunca começa sozinho.
+Quem ativa *reduzir movimento* no sistema vê o site sem animações. Os botões têm foco visível, as fotos têm texto alternativo e o som pode ser desligado no topo.
 
 ## Celular
 

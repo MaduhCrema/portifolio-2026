@@ -5,7 +5,7 @@
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- efeitos sonoros (WebAudio, sem arquivos) ---------- */
-  let somLigado = false;
+  let somLigado = true; // som ligado por padrão
   let ctx = null;
 
   const audio = () => {
@@ -54,14 +54,26 @@
 
   const botaoSom = document.getElementById('som');
   const labelSom = document.getElementById('som-label');
-  botaoSom.addEventListener('click', () => {
-    somLigado = !somLigado;
+  const pintarSom = () => {
     botaoSom.setAttribute('aria-pressed', String(somLigado));
     botaoSom.style.background = somLigado ? '#1E1B1F' : 'transparent';
     botaoSom.style.color = somLigado ? '#FBF3E4' : '#1E1B1F';
-    labelSom.textContent = somLigado ? 'som ligado' : 'ligar som';
+    labelSom.textContent = somLigado ? 'som ligado' : 'som desligado';
+  };
+  pintarSom();
+  botaoSom.addEventListener('click', () => {
+    somLigado = !somLigado;
+    pintarSom();
     if (somLigado) sfx('chime', true);
   });
+
+  // O navegador só libera áudio depois do primeiro clique, toque ou tecla.
+  // Assim que a pessoa interage, o som (já ligado) começa a funcionar.
+  const destravar = () => {
+    if (somLigado) audio();
+    ['pointerdown', 'keydown', 'touchstart'].forEach((ev) => window.removeEventListener(ev, destravar, true));
+  };
+  ['pointerdown', 'keydown', 'touchstart'].forEach((ev) => window.addEventListener(ev, destravar, true));
 
   document.querySelectorAll('[data-hover]').forEach((el) => {
     el.addEventListener('mouseenter', () => sfx(el.dataset.hover));
