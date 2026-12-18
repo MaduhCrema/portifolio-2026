@@ -19,14 +19,14 @@
 </head>
 <body>
 
-<nav class="wrap" style="padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<header class="topo-fixo"><nav class="wrap nav" aria-label="Seções do site">
 <a href="#topo" class="mono wig" data-hover="pop" style="font-weight:700;font-size:20px;color:#1E1B1F;text-decoration:none;display:inline-block">madu<span style="color:#9E3D66">.log</span><span class="blink" style="color:#9E3D66">_</span></a>
-<div class="mono" style="display:flex;flex-wrap:wrap;gap:22px;font-size:14px;align-items:center">
-<a href="#sobre" data-hover="tick" data-click="click">sobre</a><a href="#trajetoria" data-hover="tick" data-click="click">trajetória</a><a href="#projetos" data-hover="tick" data-click="click">projetos</a><a href="#blog" data-hover="tick" data-click="click">blog</a><a href="#contato" data-hover="tick" data-click="click">contato</a>
+<div class="mono nav-links">
+<div class="nav-abas"><a href="#sobre" data-hover="tick" data-click="click">sobre</a><a href="#trajetoria" data-hover="tick" data-click="click">trajetória</a><a href="#projetos" data-hover="tick" data-click="click">projetos</a><a href="#blog" data-hover="tick" data-click="click">blog</a><a href="#contato" data-hover="tick" data-click="click">contato</a></div>
 <button type="button" id="som" aria-pressed="true" class="mono pill" style="display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #1E1B1F;background:#1E1B1F;color:#FBF3E4;font-size:13px;cursor:pointer">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg><span id="som-label">som ligado</span></button>
 </div>
-</nav>
+</nav></header>
 
 <main>
 <section id="topo" class="wrap" style="position:relative;padding-top:40px;padding-bottom:120px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
@@ -230,6 +230,8 @@
 <div style="flex:0 0 auto;display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px"><figure class="booth" style="margin:0;position:relative;background:#FFFDF8;padding:12px 12px 44px;box-shadow:0 2px 4px rgba(30,27,31,.08),0 18px 38px rgba(30,27,31,.18);transform:rotate(3deg)"><span class="tape" aria-hidden="true" style="top:-14px;margin-left:-48px;width:96px;height:28px;background:rgba(243,166,198,.75);transform:rotate(-5deg)"></span><img src="assets/img/madu-flash.webp" alt="Madu tirando foto no espelho com flash" style="width:256px;height:402px;object-fit:cover;display:block"><figcaption class="hand" style="position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:26px;color:#9E3D66">até a próxima ✶</figcaption></figure><p class="serif thanks" style="writing-mode:vertical-rl;font-size:88px;margin:0;color:#A84872;line-height:1">thank you ✶</p></div>
 </section>
 </main>
+
+<a href="#topo" id="voltar-topo" class="mono pill" data-hover="pop" data-click="click" aria-label="Voltar ao topo"><span aria-hidden="true">↑</span> topo</a>
 
 <footer class="mono wrap" style="border-top:1px solid #1E1B1F;padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:13px">
 <span>© 2026 Maria Eduarda Crema Carlos</span>

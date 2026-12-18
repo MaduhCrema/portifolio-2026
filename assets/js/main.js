@@ -82,6 +82,29 @@
     el.addEventListener('click', () => sfx(el.dataset.click));
   });
 
+  /* ---------- header fixo, voltar ao topo e aba ativa ---------- */
+  const topo = document.querySelector('.topo-fixo');
+  const voltar = document.getElementById('voltar-topo');
+  const aoRolar = () => {
+    const y = window.scrollY;
+    topo.classList.toggle('rolou', y > 8);
+    voltar.classList.toggle('visivel', y > 700);
+  };
+  window.addEventListener('scroll', aoRolar, { passive: true });
+  aoRolar();
+
+  const abas = document.querySelectorAll('.nav-abas a');
+  const alvos = [...abas].map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver((entradas) => {
+      entradas.forEach((e) => {
+        if (!e.isIntersecting) return;
+        abas.forEach((a) => a.setAttribute('aria-current', String(a.getAttribute('href') === '#' + e.target.id)));
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    alvos.forEach((el) => obs.observe(el));
+  }
+
   /* ---------- digitação do $foco ---------- */
   const focos = ['dev full-stack.', 'infraestrutura.', 'automação.', 'observabilidade.'];
   const typed = document.getElementById('typed');

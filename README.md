@@ -60,6 +60,9 @@ Cada card mostra o projeto de verdade: o print da Fermenta, a foto do Pibot, a v
 <img src="docs/projetos.png" alt="Os projetos em cards com fita adesiva" width="820">
 </div>
 
+### 🧭 Navegação
+O topo fica fixo enquanto você rola, com a aba da seção atual destacada, e um botão **↑ topo** aparece no canto para voltar ao início.
+
 ### ♿ Acessibilidade e movimento
 Quem ativa *reduzir movimento* no sistema vê o site sem animações. Os botões têm foco visível, as fotos têm texto alternativo e o som pode ser desligado no topo.
 
