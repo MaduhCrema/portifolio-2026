@@ -125,6 +125,6 @@ python3 -m http.server 8080   # http://localhost:8080
 
 ---
 
-feito com ✶ e café por **Madu** · [LinkedIn](https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174) · [GitHub](https://github.com/MaduhCrema)
+feito com ✶ por **Madu** · [LinkedIn](https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174) · [GitHub](https://github.com/MaduhCrema)
 
 </div>
