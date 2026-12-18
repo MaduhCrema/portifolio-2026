@@ -54,7 +54,7 @@ Cada foto fica pendurada num varal com um prendedor. Quando o mouse passa por ci
 </div>
 
 ### 🗂️ Os projetos
-Os cards podem ser filtrados por área (dev, automação, hardware). Cada um tem um espaço de **resultado** para eu ir preenchendo com números, antes e depois, ou links.
+Cada card tem uma ilustração feita para o projeto, no mesmo estilo do site, e pode ser filtrado por área (dev, automação, hardware). Clicando, a Fermenta abre o site no ar e os outros abrem o repositório no GitHub. O Chat com IA não tem link, porque o código é privado da empresa.
 
 <div align="center">
 <img src="docs/projetos.png" alt="Os projetos em cards com fita adesiva" width="820">
@@ -88,8 +88,8 @@ docs/                 as imagens deste README
 | quero mudar… | onde |
 | --- | --- |
 | um texto | `index.html` |
-| o print de um projeto | coloque a imagem em `assets/img/` e troque a `<div class="ph" …>` do card por `<img class="thumb" src="assets/img/ARQUIVO.webp" alt="…">` |
-| o resultado de um projeto | o texto dentro de `<p class="res">` |
+| a ilustração de um projeto | os arquivos `assets/img/proj-*.svg` (são SVG, dá para abrir e editar as cores direto no código) |
+| o link de um projeto | o `href` do card, procurando por `class="card` no `index.html` |
 | o link do CV | coloque o PDF em `assets/` e aponte o botão **baixar CV** para ele (hoje está `href="#"`) |
 | os comandos do terminal | o objeto `saidas` em `assets/js/main.js` |
 | as frases da faixa | as `<span>` dentro de `.marquee` no `index.html` |
