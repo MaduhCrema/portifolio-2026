@@ -1,35 +1,130 @@
-# madu.log — portfólio
+<div align="center">
 
-Portfólio pessoal da Madu (Maria Eduarda Crema Carlos): desenvolvedora full-stack e analista de infraestrutura.
+# ✶ madu.log
 
-Site estático, sem build: HTML, CSS e JavaScript puros.
+**Um terminal com cara de zine.**
+O meu portfólio: quem eu sou, o que já construí e onde cuido para as coisas continuarem de pé.
 
-## Estrutura
+[O que tem no site](#o-que-tem-no-site) · [Por dentro](#por-dentro) · [Editar o conteúdo](#editar-o-conteúdo) · [Publicar na Vercel](#publicar-na-vercel) · [Rodar no computador](#rodar-no-computador)
+
+<img src="docs/inicio.png" alt="O início do site: oi, eu sou a Madu! Construo sistemas e cuido de onde eles rodam" width="900">
+
+</div>
+
+---
+
+## O que é
+
+O **madu.log** é o nome que uso em tudo (Twitter, Notion, blog) e agora também é o meu portfólio. A ideia é um site que parece um terminal, mas com cara de caderno de recortes: fita adesiva, polaroids, tirinha de cabine de fotos e efeitos sonoros que você liga se quiser.
+
+Sou desenvolvedora full-stack de origem e trabalho com infraestrutura por escolha. O site conta essa história do código ao servidor.
+
+Feito em **HTML, CSS e JavaScript puros**, sem framework e sem build, publicado na **Vercel**.
+
+## O que tem no site
+
+| | Seção | Comando | O que mostra |
+| --- | --- | --- | --- |
+| 👋 | **Início** | `$ whoami` | quem eu sou, em uma frase, com o foco digitando sozinho |
+| 📸 | **Sobre** | `$ cat sobre.md` | a minha história, a tirinha de fotos e um terminal de verdade |
+| 🌱 | **Trajetória** | `$ git log --graph` | de 2020 até hoje, cada etapa como um commit |
+| 🖼️ | **Momentos** | `$ ls ~/fotos/momentos` | os commits da vida real, num varal de polaroids |
+| 🛠️ | **Projetos** | `$ ls ~/projetos` | Fermenta, Pibot, Mapeamento LiDAR 2D e Chat com IA |
+| 📓 | **Blog** | `$ cat README.madu` | o blog que vem aí, organizado como um sistema de arquivos Linux |
+| 📦 | **Ferramentas** | `$ apt list --installed` | a stack de desenvolvimento e de infra |
+| 💌 | **Contato** | `$ exit` | e-mail, LinkedIn, GitHub e CV |
+
+<div align="center">
+<img src="docs/sobre.png" alt="A seção Sobre, com a tirinha de fotos e o terminal interativo" width="820">
+</div>
+
+## Por dentro
+
+### 💻 O terminal
+Dá para digitar de verdade. Experimente `help`, `whoami`, `ls`, `stack`, `contato`, `sudo` e `clear`. Os botões embaixo rodam os comandos com um clique.
+
+### 🔊 Os efeitos sonoros
+Ficam desligados por padrão, e o botão **ligar som** no topo acende. São sons sintetizados na hora com a Web Audio API, sem nenhum arquivo de áudio: um *pop* nos botões, um *tick* nos links, o barulho de teclado no terminal e um clique de câmera nas polaroids.
+
+### 🖼️ As polaroids
+Cada foto fica pendurada num varal com um prendedor. Quando o mouse passa por cima, ela se endireita e sobe um pouquinho.
+
+<div align="center">
+<img src="docs/momentos.png" alt="O varal de polaroids com os momentos" width="820">
+</div>
+
+### 🗂️ Os projetos
+Os cards podem ser filtrados por área (dev, automação, hardware). Cada um tem um espaço de **resultado** para eu ir preenchendo com números, antes e depois, ou links.
+
+<div align="center">
+<img src="docs/projetos.png" alt="Os projetos em cards com fita adesiva" width="820">
+</div>
+
+### ♿ Acessibilidade e movimento
+Quem ativa *reduzir movimento* no sistema vê o site sem animações. Os botões têm foco visível, as fotos têm texto alternativo e o som nunca começa sozinho.
+
+## Celular
+
+As seções viram uma coluna só, e as polaroids ficam duas por linha.
+
+<div align="center">
+<img src="docs/celular.png" alt="O início do site no celular" width="260">
+</div>
+
+---
+
+## Editar o conteúdo
+
+Tudo fica em três arquivos:
 
 ```
-index.html            página única (todas as seções)
-assets/css/style.css  estilos, animações e responsivo
-assets/js/main.js     efeitos sonoros, terminal, digitação e filtro de projetos
-assets/img/           fotos (webp) e favicon
+index.html            o conteúdo de todas as seções
+assets/css/style.css  cores, animações e o ajuste para celular
+assets/js/main.js     som, terminal, digitação e filtro dos projetos
+assets/img/           fotos em .webp e o favicon
+docs/                 as imagens deste README
 ```
 
-## Rodar localmente
+| quero mudar… | onde |
+| --- | --- |
+| um texto | `index.html` |
+| o print de um projeto | coloque a imagem em `assets/img/` e troque a `<div class="ph" …>` do card por `<img class="thumb" src="assets/img/ARQUIVO.webp" alt="…">` |
+| o resultado de um projeto | o texto dentro de `<p class="res">` |
+| o link do CV | coloque o PDF em `assets/` e aponte o botão **baixar CV** para ele (hoje está `href="#"`) |
+| os comandos do terminal | o objeto `saidas` em `assets/js/main.js` |
+| as frases da faixa | as `<span>` dentro de `.marquee` no `index.html` |
+| as palavras que se digitam no início | a lista `focos` em `assets/js/main.js` |
 
-Abra o `index.html` no navegador, ou sirva a pasta:
+> Dica: converta fotos novas para `.webp` antes de subir. Elas ficam bem menores e o site carrega mais rápido.
+
+---
+
+## Publicar na Vercel
+
+Precisa só de uma conta na [Vercel](https://vercel.com), entrando com o GitHub. Tudo no plano gratuito.
+
+1. **Add New › Project**.
+2. Em *Import Git Repository*, escolha **portifolio-2026**. Se ele não aparecer, clique em **Adjust GitHub App Permissions** e libere o repositório.
+3. Em **Framework Preset**, escolha **Other**. Deixe o *Build Command* vazio e o *Root Directory* como `./`.
+4. **Deploy**. Em cerca de um minuto sai o endereço `portifolio-2026.vercel.app`.
+5. (Opcional) Em **Settings › Domains**, troque para `madulog.vercel.app` ou ligue um domínio próprio.
+
+Daqui em diante, cada `git push` na `main` publica a versão nova.
+
+---
+
+## Rodar no computador
+
+Não precisa instalar nada. Abra o `index.html` no navegador, ou sirva a pasta para testar como no site:
 
 ```bash
-python3 -m http.server 8080
-# http://localhost:8080
+python3 -m http.server 8080   # http://localhost:8080
 ```
 
-## Onde editar
+<div align="center">
 
-- **Textos e seções:** `index.html`
-- **Projetos:** procure por `class="card` no `index.html`. Para trocar o placeholder `[ print / GIF do projeto ]` por uma imagem, coloque o arquivo em `assets/img/` e troque a `<div class="ph" …>` por `<img class="thumb" src="assets/img/SEU-ARQUIVO.webp" alt="…">`.
-- **Resultado dos projetos:** o texto dentro de `<p class="res">`.
-- **Link do CV:** o botão `baixar CV` (hoje `href="#"`). Coloque o PDF em `assets/` e aponte para ele.
-- **Comandos do terminal:** objeto `saidas` em `assets/js/main.js`.
+---
 
-## Deploy
+feito com ✶ e café por **Madu** · [LinkedIn](https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174) · [GitHub](https://github.com/MaduhCrema)
 
-Hospedado na Vercel como site estático (Framework Preset: **Other**, sem comando de build). Cada push na branch `main` gera um deploy novo.
+</div>
