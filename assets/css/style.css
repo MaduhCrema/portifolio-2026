@@ -105,3 +105,8 @@ section[id]{scroll-margin-top:84px}
   section[id]{scroll-margin-top:110px}
   #voltar-topo{right:16px;bottom:16px}
 }
+
+/* blog */
+.tree .dir{color:#F3A6C6}
+.tree .desc{color:#B8A9AE}
+@media (max-width:520px){.tree{font-size:13px!important;padding:18px!important}}
