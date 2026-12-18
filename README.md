@@ -54,7 +54,7 @@ Cada foto fica pendurada num varal com um prendedor. Quando o mouse passa por ci
 </div>
 
 ### 🗂️ Os projetos
-Cada card tem uma ilustração feita para o projeto, no mesmo estilo do site, e pode ser filtrado por área (dev, automação, hardware). Clicando, a Fermenta abre o site no ar e os outros abrem o repositório no GitHub. O Chat com IA não tem link, porque o código é privado da empresa.
+Cada card mostra o projeto de verdade: o print da Fermenta, a foto do Pibot, a varredura do LiDAR com o sensor e um exemplo do chat com IA, e pode ser filtrado por área (dev, automação, hardware). Clicando, a Fermenta abre o site no ar e os outros abrem o repositório no GitHub. O Chat com IA não tem link, porque o código é privado da empresa.
 
 <div align="center">
 <img src="docs/projetos.png" alt="Os projetos em cards com fita adesiva" width="820">
@@ -88,7 +88,7 @@ docs/                 as imagens deste README
 | quero mudar… | onde |
 | --- | --- |
 | um texto | `index.html` |
-| a ilustração de um projeto | os arquivos `assets/img/proj-*.svg` (são SVG, dá para abrir e editar as cores direto no código) |
+| a imagem de um projeto | os arquivos `assets/img/proj-*.webp` (proporção 2:1, por exemplo 1280×640) |
 | o link de um projeto | o `href` do card, procurando por `class="card` no `index.html` |
 | o link do CV | coloque o PDF em `assets/` e aponte o botão **baixar CV** para ele (hoje está `href="#"`) |
 | os comandos do terminal | o objeto `saidas` em `assets/js/main.js` |
