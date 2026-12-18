@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>madu.log — portfólio da Madu</title>
+<meta name="description" content="Maria Eduarda Crema Carlos (Madu): desenvolvedora full-stack e analista de infraestrutura. Construo sistemas e cuido de onde eles rodam.">
+<meta property="og:title" content="madu.log — portfólio da Madu">
+<meta property="og:description" content="Construo sistemas e cuido de onde eles rodam.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/madu-hero.webp">
+<meta name="theme-color" content="#FBF3E4">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&family=Caveat:wght@600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<nav class="wrap" style="padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<a href="#topo" class="mono wig" data-hover="pop" style="font-weight:700;font-size:20px;color:#1E1B1F;text-decoration:none;display:inline-block">madu<span style="color:#9E3D66">.log</span><span class="blink" style="color:#9E3D66">_</span></a>
+<div class="mono" style="display:flex;flex-wrap:wrap;gap:22px;font-size:14px;align-items:center">
+<a href="#sobre" data-hover="tick" data-click="click">sobre</a><a href="#trajetoria" data-hover="tick" data-click="click">trajetória</a><a href="#projetos" data-hover="tick" data-click="click">projetos</a><a href="#blog" data-hover="tick" data-click="click">blog</a><a href="#contato" data-hover="tick" data-click="click">contato</a>
+<button type="button" id="som" aria-pressed="false" class="mono pill" style="display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #1E1B1F;background:transparent;color:#1E1B1F;font-size:13px;cursor:pointer">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg><span id="som-label">ligar som</span></button>
+</div>
+</nav>
+
+<main>
+<section id="topo" class="wrap" style="position:relative;padding-top:40px;padding-bottom:120px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div style="flex:1 1 560px;min-width:0;position:relative;z-index:2">
+<p class="cmd">$ whoami<span class="blink">▍</span></p>
+<p class="hand word" style="font-size:36px;color:#9E3D66;margin:0 0 4px;transform:rotate(-3deg);animation-delay:.1s">oi, eu sou a Madu!</p>
+<h1 class="serif" style="font-size:clamp(52px,8.4vw,120px);line-height:.9;margin:0 0 28px;letter-spacing:-1px">
+<span class="word" style="animation-delay:.2s">Construo</span> <span class="word" style="animation-delay:.3s">sistemas</span><br>
+<em class="word" style="color:#9E3D66;animation-delay:.45s">e cuido</em> <em class="word" style="color:#9E3D66;animation-delay:.55s">de onde</em><br>
+<span class="word" style="animation-delay:.7s">eles</span> <span class="word" style="animation-delay:.8s;background:#F3D6E2;padding:0 14px;border-radius:999px">rodam.</span></h1>
+<p class="mono" style="font-size:17px;margin:0 0 24px;min-height:26px">$ echo $foco → <span id="typed" style="color:#9E3D66;font-weight:700">dev full-stack.</span><span class="blink">▍</span></p>
+<p style="font-size:19px;line-height:1.55;max-width:540px;margin:0 0 32px">Desenvolvedora full-stack que foi parar na infraestrutura e gostou. Hoje sou Analista de TI na UNIOESTE e trabalho dos dois lados: escrevo o código e cuido de onde ele roda.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<a href="#projetos" class="mono pill" data-hover="pop" data-click="click" style="background:#1E1B1F;color:#FBF3E4;padding:15px 26px;border-radius:999px;text-decoration:none;font-size:15px">./ver-projetos</a>
+<a href="#terminal" class="mono pill" data-hover="pop" data-click="click" style="border:2px solid #1E1B1F;color:#1E1B1F;padding:13px 24px;border-radius:999px;text-decoration:none;font-size:15px">abrir o terminal ↘</a>
+</div>
+</div>
+<div class="hero-art">
+<div style="position:absolute;inset:90px 10px 0 40px;background:#A84872;border-radius:240px 240px 24px 24px;transform:rotate(4deg)"></div>
+<img class="hero-photo" src="assets/img/madu-hero.webp" alt="Foto da Madu" width="649" height="560" fetchpriority="high">
+<svg class="spin" aria-hidden="true" width="150" height="150" viewBox="0 0 200 200" style="position:absolute;right:-30px;top:-20px">
+<defs><path id="circ" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
+<circle cx="100" cy="100" r="98" fill="#1E1B1F"/>
+<text font-family="JetBrains Mono" font-size="17" fill="#FBF3E4" letter-spacing="3"><textPath href="#circ">madu.log ✶ portfólio ✶ 2026 ✶ </textPath></text>
+<path d="M100 72l7 17 18 1-14 12 5 18-16-10-16 10 5-18-14-12 18-1z" fill="#F3A6C6"/></svg>
+<div class="float" style="position:absolute;left:-36px;top:180px"><svg aria-hidden="true" width="72" height="72" viewBox="0 0 24 24"><path d="M12 1l3.1 7.2 7.9.7-6 5.2 1.8 7.7L12 17.8 5.2 21.8 7 14.1 1 8.9l7.9-.7z" fill="#FBF3E4" stroke="#1E1B1F" stroke-width="1"/></svg></div>
+<p class="hand float" style="position:absolute;left:-20px;bottom:-10px;font-size:28px;margin:0;padding:2px 12px;background:#FBF3E4;border:2px solid #1E1B1F;border-radius:12px;transform:rotate(-6deg);animation-delay:-2s">dev ⇄ infra ✶</p>
+</div>
+</section>
+
+<div aria-hidden="true" style="background:#1E1B1F;color:#FBF3E4;transform:rotate(-1.5deg);margin:0 -40px;padding:14px 0;overflow:hidden">
+<div class="marquee serif" style="font-size:34px;gap:40px;white-space:nowrap"><span>escrevo o código e cuido do servidor <span style="color:#F3A6C6">✶</span></span><span>do commit ao uptime <span style="color:#F3A6C6">✶</span></span><span>docker compose up -d <span style="color:#F3A6C6">✶</span></span><span>logs contam histórias <span style="color:#F3A6C6">✶</span></span><span>deploy com monitoramento <span style="color:#F3A6C6">✶</span></span><span>bug resolvido vira README <span style="color:#F3A6C6">✶</span></span><span>da Latinoware à produção <span style="color:#F3A6C6">✶</span></span><span>escrevo o código e cuido do servidor <span style="color:#F3A6C6">✶</span></span><span>do commit ao uptime <span style="color:#F3A6C6">✶</span></span><span>docker compose up -d <span style="color:#F3A6C6">✶</span></span><span>logs contam histórias <span style="color:#F3A6C6">✶</span></span><span>deploy com monitoramento <span style="color:#F3A6C6">✶</span></span><span>bug resolvido vira README <span style="color:#F3A6C6">✶</span></span><span>da Latinoware à produção <span style="color:#F3A6C6">✶</span></span></div>
+</div>
+
+<section id="sobre" class="wrap" style="padding-top:120px;padding-bottom:100px;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+<div class="reveal" style="flex:0 0 200px"><figure class="booth" style="margin:0;position:relative;background:#FFFDF8;padding:12px 12px 0;box-shadow:0 2px 4px rgba(30,27,31,.08),0 16px 34px rgba(30,27,31,.16);transform:rotate(-3deg)">
+<span class="tape" aria-hidden="true" style="top:-14px;margin-left:-44px;width:88px;background:rgba(243,166,198,.75);transform:rotate(4deg)"></span>
+<img src="assets/img/tirinha-1.webp" alt="Madu olhando de lado, em preto e branco" style="margin-bottom:8px" loading="lazy">
+<img src="assets/img/tirinha-2.webp" alt="Madu tirando foto no espelho com flash" style="margin-bottom:8px" loading="lazy">
+<img src="assets/img/tirinha-3.webp" alt="Madu de beca na formatura, fazendo sinal de paz" loading="lazy">
+<figcaption class="hand" style="text-align:center;font-size:24px;color:#9E3D66;padding:8px 0 10px">madu.log · 2026</figcaption>
+</figure></div>
+<div class="reveal" style="flex:1 1 420px;min-width:0">
+<p class="cmd">$ cat sobre.md</p>
+<h2 class="serif h2" style="margin-bottom:24px">Do código <em style="color:#9E3D66">ao servidor</em>.</h2>
+<p style="font-size:18px;line-height:1.6;margin:0 0 16px">Comecei construindo software e descobri que gosto tanto de escrever o código quanto de garantir que ele continue de pé depois do deploy.</p>
+<p style="font-size:18px;line-height:1.6;margin:0 0 16px">Ter passado pelos dois lados muda o jeito que eu trabalho: quando desenvolvo, penso em quem vai manter e monitorar. Quando cuido da infra, entendo o que a aplicação precisa.</p>
+<p style="font-size:18px;line-height:1.6;margin:0">Sou bacharel em Ciência da Computação pela UNIOESTE e faço especialização em Engenharia de Software. Gosto de documentar o que aprendo, inclusive os erros.</p>
+<p class="hand" style="font-size:30px;color:#9E3D66;margin:24px 0 0;transform:rotate(-2deg)">psiu, tenta digitar <span style="background:#F3D6E2;padding:0 8px">help</span> no terminal →</p>
+</div>
+<div id="terminal" class="reveal" style="flex:1 1 380px;min-width:0;background:#1E1B1F;color:#E9D9C8;border-radius:16px;box-shadow:10px 10px 0 #A84872">
+<div style="display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #3A3438">
+<span style="width:12px;height:12px;border-radius:50%;background:#F3A6C6"></span><span style="width:12px;height:12px;border-radius:50%;background:#E9D9C8"></span><span style="width:12px;height:12px;border-radius:50%;background:#7BD88F"></span>
+<span class="mono" style="font-size:12px;color:#B8A9AE;margin-left:8px">madu@log: ~</span></div>
+<div id="term-body" class="mono" style="padding:16px;font-size:14px;line-height:1.6;height:240px;overflow-y:auto">
+<div id="term-out" aria-live="polite"><div style="color:#B8A9AE;white-space:pre-wrap">madu.log v2026 — digite help</div></div>
+<form id="term-form" style="display:flex;gap:8px;align-items:center;margin:0"><span style="color:#7BD88F">$</span>
+<label for="cli" class="sr">Digite um comando</label>
+<input id="cli" autocomplete="off" spellcheck="false" placeholder="digite help" class="mono" style="flex:1;min-width:0;background:transparent;border:0;outline:none;color:#FBF3E4;font-size:14px;padding:4px 0"></form>
+</div>
+<div class="mono" style="display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 16px;font-size:12px">
+<button type="button" data-cmd="help" class="mono pill" style="background:#3A3438;color:#FBF3E4;border:0;border-radius:999px;padding:0 14px;min-height:44px;font-size:12px;cursor:pointer">help</button><button type="button" data-cmd="whoami" class="mono pill" style="background:#3A3438;color:#FBF3E4;border:0;border-radius:999px;padding:0 14px;min-height:44px;font-size:12px;cursor:pointer">whoami</button><button type="button" data-cmd="ls" class="mono pill" style="background:#3A3438;color:#FBF3E4;border:0;border-radius:999px;padding:0 14px;min-height:44px;font-size:12px;cursor:pointer">ls</button><button type="button" data-cmd="stack" class="mono pill" style="background:#3A3438;color:#FBF3E4;border:0;border-radius:999px;padding:0 14px;min-height:44px;font-size:12px;cursor:pointer">stack</button><button type="button" data-cmd="sudo" class="mono pill" style="background:#3A3438;color:#FBF3E4;border:0;border-radius:999px;padding:0 14px;min-height:44px;font-size:12px;cursor:pointer">sudo</button>
+</div>
+</div>
+</section>
+
+<svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="display:block;width:100%;height:80px;margin-bottom:-2px"><path d="M0 40 C 180 0, 360 80, 540 40 S 900 0, 1080 40 S 1300 80, 1440 30 L1440 80 L0 80 Z" fill="#A84872"/></svg>
+<section id="trajetoria" style="background:#A84872;color:#FBF3E4">
+<div class="wrap" style="padding-top:60px;padding-bottom:100px">
+<p class="mono" style="font-size:15px;margin:0 0 12px;color:#FBE3EE">$ git log --graph --oneline</p>
+<h2 class="serif h2" style="margin-bottom:48px">Trajetória</h2>
+<div style="position:relative;padding-left:44px">
+<div style="position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:#FBE3EE;border-radius:2px"></div>
+<div class="reveal" data-hover="tick" style="position:relative;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px dashed rgba(251,227,238,.45)">
+<span style="position:absolute;left:-41px;top:22px;width:20px;height:20px;border-radius:50%;background:#F3A6C6;border:3px solid #FBE3EE"></span>
+<span class="mono" style="font-size:14px;font-weight:700;color:#FBE3EE;width:110px">2026</span>
+<span class="mono" style="font-size:16px;font-weight:700;width:90px">feat:</span>
+<span style="font-size:18px;flex:1 1 360px;line-height:1.5">Analista de TI na UNIOESTE, no time de infraestrutura e DevOps. Cuido de dois servidores de produção (portal de periódicos acadêmicos e livraria on-line) e lidero a integração de um sistema interno com o Chatwoot.</span>
+</div><div class="reveal" data-hover="tick" style="position:relative;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px dashed rgba(251,227,238,.45)">
+<span style="position:absolute;left:-41px;top:22px;width:20px;height:20px;border-radius:50%;background:#A84872;border:3px solid #FBE3EE"></span>
+<span class="mono" style="font-size:14px;font-weight:700;color:#FBE3EE;width:110px">2026</span>
+<span class="mono" style="font-size:16px;font-weight:700;width:90px">feat:</span>
+<span style="font-size:18px;flex:1 1 360px;line-height:1.5">Assistente de Desenvolvimento (full-stack) na Aliare. Num ERP corporativo, resolvi gargalos de performance e bugs críticos em exclusão em cascata e cálculos financeiros, e evoluí relatórios fiscais.</span>
+</div><div class="reveal" data-hover="tick" style="position:relative;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px dashed rgba(251,227,238,.45)">
+<span style="position:absolute;left:-41px;top:22px;width:20px;height:20px;border-radius:50%;background:#A84872;border:3px solid #FBE3EE"></span>
+<span class="mono" style="font-size:14px;font-weight:700;color:#FBE3EE;width:110px">2025</span>
+<span class="mono" style="font-size:16px;font-weight:700;width:90px">feat:</span>
+<span style="font-size:18px;flex:1 1 360px;line-height:1.5">Full Stack Developer na Potenza. Aplicações de chat com IA e uma base reutilizável que atendeu vários domínios (jurídico, educacional).</span>
+</div><div class="reveal" data-hover="tick" style="position:relative;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px dashed rgba(251,227,238,.45)">
+<span style="position:absolute;left:-41px;top:22px;width:20px;height:20px;border-radius:50%;background:#1E1B1F;border:3px solid #FBE3EE"></span>
+<span class="mono" style="font-size:14px;font-weight:700;color:#FBE3EE;width:110px">2025</span>
+<span class="mono" style="font-size:16px;font-weight:700;width:90px">release:</span>
+<span style="font-size:18px;flex:1 1 360px;line-height:1.5">Formada em Ciência da Computação pela UNIOESTE.</span>
+</div><div class="reveal" data-hover="tick" style="position:relative;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px dashed rgba(251,227,238,.45)">
+<span style="position:absolute;left:-41px;top:22px;width:20px;height:20px;border-radius:50%;background:#A84872;border:3px solid #FBE3EE"></span>
+<span class="mono" style="font-size:14px;font-weight:700;color:#FBE3EE;width:110px">2024–2025</span>
+<span class="mono" style="font-size:16px;font-weight:700;width:90px">feat:</span>
+<span style="font-size:18px;flex:1 1 360px;line-height:1.5">TCC: robô com mapeamento de ambientes por LiDAR 2D.</span>
+</div><div class="reveal" data-hover="tick" style="position:relative;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px dashed rgba(251,227,238,.45)">
+<span style="position:absolute;left:-41px;top:22px;width:20px;height:20px;border-radius:50%;background:#A84872;border:3px solid #FBE3EE"></span>
+<span class="mono" style="font-size:14px;font-weight:700;color:#FBE3EE;width:110px">2022–2024</span>
+<span class="mono" style="font-size:16px;font-weight:700;width:90px">feat:</span>
+<span style="font-size:18px;flex:1 1 360px;line-height:1.5">Projeto de robótica Pibot.</span>
+</div><div class="reveal" data-hover="tick" style="position:relative;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px dashed rgba(251,227,238,.45)">
+<span style="position:absolute;left:-41px;top:22px;width:20px;height:20px;border-radius:50%;background:#FBF3E4;border:3px solid #FBE3EE"></span>
+<span class="mono" style="font-size:14px;font-weight:700;color:#FBE3EE;width:110px">2020</span>
+<span class="mono" style="font-size:16px;font-weight:700;width:90px">init:</span>
+<span style="font-size:18px;flex:1 1 360px;line-height:1.5">Ingresso em Ciência da Computação na UNIOESTE.</span>
+</div>
+</div>
+</div>
+</section>
+<svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="display:block;width:100%;height:80px;margin-top:-2px"><path d="M0 0 L1440 0 L1440 40 C 1260 80, 1080 10, 900 40 S 540 80, 360 30 S 120 60, 0 30 Z" fill="#A84872"/></svg>
+
+<section id="momentos" class="wrap" style="padding-top:60px;padding-bottom:40px;position:relative">
+<p class="cmd">$ ls ~/fotos/momentos</p>
+<h2 class="serif h2" style="margin-bottom:8px">Alguns <em style="color:#9E3D66">commits da vida real</em></h2>
+<p class="hand" style="font-size:28px;color:#9E3D66;margin:0;transform:rotate(-1deg)">momentos que me trouxeram até aqui ✶</p>
+<svg aria-hidden="true" viewBox="0 0 1200 80" preserveAspectRatio="none" style="display:block;width:100%;height:80px;margin-top:24px"><path d="M0 10 Q 600 110 1200 10" fill="none" stroke="#1E1B1F" stroke-width="2"/></svg>
+<div class="varal"><button type="button" class="polaroid swing" data-hover="pop" data-click="shutter" style="transform:rotate(-3deg);margin-top:30px"><svg class="clip" aria-hidden="true" width="26" height="34" viewBox="0 0 26 34"><path d="M7 2h12v6H7z" fill="none" stroke="#1E1B1F" stroke-width="2.2" stroke-linejoin="round"/><path d="M3 10h20l-2 14H5z" fill="#1E1B1F"/><path d="M8 24v8M18 24v8" stroke="#1E1B1F" stroke-width="2"/></svg>
+<img src="assets/img/latinoware-2022.webp" alt="Madu e amiga nas letras gigantes da Latinoware 2022" width="600" height="400" loading="lazy">
+<span class="cap hand">Latinoware 2022</span></button><button type="button" class="polaroid swing" data-hover="pop" data-click="shutter" style="transform:rotate(2deg);margin-top:62px"><svg class="clip" aria-hidden="true" width="26" height="34" viewBox="0 0 26 34"><path d="M7 2h12v6H7z" fill="none" stroke="#1E1B1F" stroke-width="2.2" stroke-linejoin="round"/><path d="M3 10h20l-2 14H5z" fill="#1E1B1F"/><path d="M8 24v8M18 24v8" stroke="#1E1B1F" stroke-width="2"/></svg>
+<img src="assets/img/maddog.webp" alt="Madu com o maddog, presidente da Linux International, no estande do LPI" width="600" height="400" loading="lazy">
+<span class="cap hand">com o maddog, da Linux International</span></button><button type="button" class="polaroid swing" data-hover="pop" data-click="shutter" style="transform:rotate(-2deg);margin-top:80px"><svg class="clip" aria-hidden="true" width="26" height="34" viewBox="0 0 26 34"><path d="M7 2h12v6H7z" fill="none" stroke="#1E1B1F" stroke-width="2.2" stroke-linejoin="round"/><path d="M3 10h20l-2 14H5z" fill="#1E1B1F"/><path d="M8 24v8M18 24v8" stroke="#1E1B1F" stroke-width="2"/></svg>
+<img src="assets/img/pibot.webp" alt="Madu e colega com o robô Pibot, controlado pelo celular" width="600" height="400" loading="lazy">
+<span class="cap hand">pilotando o Pibot pelo celular</span></button><button type="button" class="polaroid swing" data-hover="pop" data-click="shutter" style="transform:rotate(2.5deg);margin-top:62px"><svg class="clip" aria-hidden="true" width="26" height="34" viewBox="0 0 26 34"><path d="M7 2h12v6H7z" fill="none" stroke="#1E1B1F" stroke-width="2.2" stroke-linejoin="round"/><path d="M3 10h20l-2 14H5z" fill="#1E1B1F"/><path d="M8 24v8M18 24v8" stroke="#1E1B1F" stroke-width="2"/></svg>
+<img src="assets/img/cacando-hardware.webp" alt="Madu e amiga segurando módulos de câmera" width="600" height="400" loading="lazy">
+<span class="cap hand">caçando hardware</span></button><button type="button" class="polaroid swing" data-hover="pop" data-click="shutter" style="transform:rotate(-3deg);margin-top:30px"><svg class="clip" aria-hidden="true" width="26" height="34" viewBox="0 0 26 34"><path d="M7 2h12v6H7z" fill="none" stroke="#1E1B1F" stroke-width="2.2" stroke-linejoin="round"/><path d="M3 10h20l-2 14H5z" fill="#1E1B1F"/><path d="M8 24v8M18 24v8" stroke="#1E1B1F" stroke-width="2"/></svg>
+<img src="assets/img/formatura.webp" alt="Madu recebendo o capelo na formatura" width="600" height="400" loading="lazy">
+<span class="cap hand">formatura em Ciência da Computação</span></button></div>
+</section>
+
+<section id="projetos" class="wrap" style="padding-top:80px;padding-bottom:120px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:56px">
+<div><p class="cmd">$ ls ~/projetos</p>
+<h2 class="serif h2">Coisas que <em style="color:#9E3D66">construí</em></h2></div>
+<div class="mono" role="group" aria-label="Filtrar projetos" style="display:flex;flex-wrap:wrap;gap:8px;font-size:13px"><button type="button" class="mono pill chip" data-filter="todos" aria-pressed="true" data-hover="tick">todos</button><button type="button" class="mono pill chip" data-filter="dev" aria-pressed="false" data-hover="tick">dev</button><button type="button" class="mono pill chip" data-filter="automação" aria-pressed="false" data-hover="tick">automação</button><button type="button" class="mono pill chip" data-filter="hardware" aria-pressed="false" data-hover="tick">hardware</button></div>
+</div>
+<div class="grid-proj"><a href="https://fermenta-madu.vercel.app" target="_blank" rel="noopener" class="card reveal" data-area="dev" data-hover="pop" style="transform:rotate(-1deg);margin-top:0px">
+<div class="tape"></div><div class="ph" style="background:#9E3D66">[ print / GIF do projeto ]</div>
+<p class="mono" style="font-size:12px;color:#9E3D66;margin:16px 0 4px">dev</p>
+<h3 class="serif" style="font-size:32px;line-height:1.02;margin:0 0 8px">Fermenta</h3>
+<p style="font-size:15px;line-height:1.5;margin:0 0 12px">Plataforma de estudos em trilhas que construí de ponta a ponta, com login, sincronização entre aparelhos e tema claro e escuro. Feita com React, Vite e Supabase.</p>
+<p class="res"><b>resultado:</b> [adicione um número, antes/depois ou link]</p>
+</a><a href="#" class="card reveal" data-area="hardware" data-hover="pop" style="transform:rotate(0.8deg);margin-top:40px">
+<div class="tape"></div><img class="thumb" src="assets/img/pibot.webp" alt="Pibot" loading="lazy">
+<p class="mono" style="font-size:12px;color:#9E3D66;margin:16px 0 4px">hardware</p>
+<h3 class="serif" style="font-size:32px;line-height:1.02;margin:0 0 8px">Pibot</h3>
+<p style="font-size:15px;line-height:1.5;margin:0 0 12px">Projeto de robótica na UNIOESTE (2022–2024): um robô controlado pelo celular, que levamos para eventos e apresentações.</p>
+<p class="res"><b>resultado:</b> [adicione um número, antes/depois ou link]</p>
+</a><a href="#" class="card reveal" data-area="hardware" data-hover="pop" style="transform:rotate(1deg);margin-top:0px">
+<div class="tape"></div><div class="ph" style="background:#6E2446">[ print / GIF do projeto ]</div>
+<p class="mono" style="font-size:12px;color:#9E3D66;margin:16px 0 4px">hardware</p>
+<h3 class="serif" style="font-size:32px;line-height:1.02;margin:0 0 8px">Mapeamento LiDAR 2D</h3>
+<p style="font-size:15px;line-height:1.5;margin:0 0 12px">Meu TCC: um robô pequeno que gera mapas 2D de ambientes internos em tempo real, integrando sensor LiDAR, Raspberry Pi e software.</p>
+<p class="res"><b>resultado:</b> [adicione um número, antes/depois ou link]</p>
+</a><a href="#" class="card reveal" data-area="automação" data-hover="pop" style="transform:rotate(-0.8deg);margin-top:40px">
+<div class="tape"></div><div class="ph" style="background:#A84872">[ print / GIF do projeto ]</div>
+<p class="mono" style="font-size:12px;color:#9E3D66;margin:16px 0 4px">automação</p>
+<h3 class="serif" style="font-size:32px;line-height:1.02;margin:0 0 8px">Chat com IA</h3>
+<p style="font-size:15px;line-height:1.5;margin:0 0 12px">Na Potenza, desenvolvi aplicações web de chat com IA: orquestração de fluxos automatizados, integração com banco de dados e gestão de contexto dos agentes.</p>
+<p class="res"><b>resultado:</b> criei uma base reutilizável de automação e armazenamento que passou a atender aplicações jurídicas e educacionais sem recomeçar do zero.</p>
+</a></div>
+<p class="mono" style="margin:56px 0 0;font-size:14px"><a href="https://github.com/MaduhCrema" target="_blank" rel="noopener" data-hover="tick">$ ls -la ~/arquivo → todos os repositórios no GitHub</a></p>
+</section>
+
+<section id="blog" style="background:#F3D6E2">
+<div class="wrap" style="padding-top:100px;padding-bottom:100px;display:flex;flex-wrap:wrap;gap:48px">
+<div class="reveal" style="flex:1 1 320px;min-width:0">
+<p class="cmd">$ cat README.madu</p>
+<h2 class="serif h2" style="margin-bottom:16px">Bugs que <em style="color:#9E3D66">me ensinaram</em></h2>
+<p style="font-size:18px;line-height:1.6;margin:0 0 24px">Tutoriais, comandos e os erros que encontro pelo caminho, sempre com a solução.</p>
+<p class="hand" style="font-size:30px;color:#9E3D66;margin:0 0 20px;transform:rotate(-2deg)">aprendendo em público ↓</p>
+</div>
+<div class="card reveal" style="flex:2 1 520px;min-width:0;align-self:center;background:#FFFFFF;border-radius:16px;padding:32px;box-shadow:6px 6px 0 #1E1B1F,0 0 0 1px #1E1B1F;transform:rotate(-1deg)">
+<p class="mono" style="font-size:13px;color:#9E3D66;margin:0 0 12px">README.madu · em breve</p>
+<p class="serif" style="font-size:40px;line-height:1.05;margin:0 0 16px">Um blog com site próprio, organizado como um sistema de arquivos Linux.</p>
+<p class="mono" style="font-size:14px;line-height:1.8;margin:0;color:#5A4A4F">/etc infra · /bin automação · /var/log erros e soluções · /doc estudos · /home carreira</p>
+</div>
+</div>
+</section>
+
+<section style="background:#1E1B1F;color:#E9D9C8">
+<div class="wrap" style="padding-top:100px;padding-bottom:100px">
+<p class="mono" style="font-size:15px;color:#F3A6C6;margin:0 0 12px">$ apt list --installed</p>
+<h2 class="serif h2" style="margin-bottom:48px;color:#FBF3E4">Ferramentas do dia a dia</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px">
+<div><p class="mono" style="font-size:14px;color:#7BD88F;margin:0 0 16px">/src · desenvolvimento</p>
+<div class="mono" style="display:flex;flex-wrap:wrap;gap:12px;font-size:15px"><span class="tool pill" data-hover="tick" style="transform:rotate(-2deg)">Java</span><span class="tool pill" data-hover="tick" style="transform:rotate(0deg)">Spring Boot</span><span class="tool pill" data-hover="tick" style="transform:rotate(2deg)">Vue.js</span><span class="tool pill" data-hover="tick" style="transform:rotate(-2deg)">Quasar</span><span class="tool pill" data-hover="tick" style="transform:rotate(0deg)">React</span><span class="tool pill" data-hover="tick" style="transform:rotate(2deg)">Vite</span><span class="tool pill" data-hover="tick" style="transform:rotate(-2deg)">TypeScript</span><span class="tool pill" data-hover="tick" style="transform:rotate(0deg)">JavaScript</span><span class="tool pill" data-hover="tick" style="transform:rotate(2deg)">PostgreSQL</span><span class="tool pill" data-hover="tick" style="transform:rotate(-2deg)">Python</span></div></div>
+<div><p class="mono" style="font-size:14px;color:#7BD88F;margin:0 0 16px">/etc · infra e automação</p>
+<div class="mono" style="display:flex;flex-wrap:wrap;gap:12px;font-size:15px"><span class="tool pill" data-hover="tick" style="transform:rotate(-2deg)">Linux</span><span class="tool pill" data-hover="tick" style="transform:rotate(0deg)">Docker</span><span class="tool pill" data-hover="tick" style="transform:rotate(2deg)">n8n</span><span class="tool pill" data-hover="tick" style="transform:rotate(-2deg)">Prometheus</span><span class="tool pill" data-hover="tick" style="transform:rotate(0deg)">Grafana</span><span class="tool pill" data-hover="tick" style="transform:rotate(2deg)">Nginx</span><span class="tool pill" data-hover="tick" style="transform:rotate(-2deg)">Redis</span><span class="tool pill" data-hover="tick" style="transform:rotate(0deg)">Supabase</span><span class="tool pill" data-hover="tick" style="transform:rotate(2deg)">Vercel</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="contato" class="wrap" style="position:relative;padding-top:130px;padding-bottom:72px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div class="float" style="position:absolute;right:180px;top:60px"><svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24"><path d="M12 1l3.1 7.2 7.9.7-6 5.2 1.8 7.7L12 17.8 5.2 21.8 7 14.1 1 8.9l7.9-.7z" fill="#F3A6C6" stroke="#1E1B1F" stroke-width="1"/></svg></div>
+<div class="reveal" style="flex:1 1 520px;min-width:0">
+<p class="cmd">$ exit</p>
+<h2 class="serif" style="font-size:clamp(52px,7vw,104px);line-height:.9;margin:0 0 24px">Obrigada por ler <em style="color:#9E3D66">meu log</em>.</h2>
+<p style="font-size:19px;line-height:1.55;margin:0 0 32px;max-width:520px">Quer trocar uma ideia sobre algum projeto? É só chamar.</p>
+<div class="mono" style="display:flex;flex-wrap:wrap;gap:12px;font-size:15px">
+<a href="mailto:eduardacremacarlos2016@gmail.com" class="pill" data-hover="pop" data-click="click" style="background:#9E3D66;color:#FFFFFF;padding:15px 26px;border-radius:999px;text-decoration:none;overflow-wrap:anywhere">eduardacremacarlos2016@gmail.com</a>
+<a href="https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174" target="_blank" rel="noopener" class="pill" data-hover="pop" style="border:2px solid #1E1B1F;color:#1E1B1F;padding:13px 22px;border-radius:999px;text-decoration:none">LinkedIn</a>
+<a href="https://github.com/MaduhCrema" target="_blank" rel="noopener" class="pill" data-hover="pop" style="border:2px solid #1E1B1F;color:#1E1B1F;padding:13px 22px;border-radius:999px;text-decoration:none">GitHub</a>
+<a href="#" class="pill" data-hover="pop" data-click="click" style="border:2px solid #1E1B1F;color:#1E1B1F;padding:13px 22px;border-radius:999px;text-decoration:none">baixar CV</a>
+</div>
+</div>
+<div style="flex:0 0 auto;display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px"><figure class="booth" style="margin:0;position:relative;background:#FFFDF8;padding:12px 12px 44px;box-shadow:0 2px 4px rgba(30,27,31,.08),0 18px 38px rgba(30,27,31,.18);transform:rotate(3deg)"><span class="tape" aria-hidden="true" style="top:-14px;margin-left:-48px;width:96px;height:28px;background:rgba(243,166,198,.75);transform:rotate(-5deg)"></span><img src="assets/img/madu-flash.webp" alt="Madu tirando foto no espelho com flash" style="width:256px;height:402px;object-fit:cover;display:block"><figcaption class="hand" style="position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:26px;color:#9E3D66">até a próxima ✶</figcaption></figure><p class="serif thanks" style="writing-mode:vertical-rl;font-size:88px;margin:0;color:#A84872;line-height:1">thank you ✶</p></div>
+</section>
+</main>
+
+<footer class="mono wrap" style="border-top:1px solid #1E1B1F;padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:13px">
+<span>© 2026 Maria Eduarda Crema Carlos</span>
+<span><span class="blink" style="color:#2E7D4F">●</span> build passing · deploy na Vercel</span>
+</footer>
+</body>
+</html>
