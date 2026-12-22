@@ -110,3 +110,12 @@ section[id]{scroll-margin-top:84px}
 .tree .dir{color:#F3A6C6}
 .tree .desc{color:#B8A9AE}
 @media (max-width:520px){.tree{font-size:13px!important;padding:18px!important}}
+
+/* seleção de texto: só o conteúdo de leitura fica selecionável */
+nav,button,.pill,.chip,.tool,.marquee,.tape,.cmd,.hand,.spin,.float,
+.polaroid,.booth,.thanks,.card .mono,.card .thumb,img,svg,#voltar-topo,
+#trajetoria .mono,#terminal>div:first-child,#terminal>div:last-child,.tree,footer{
+  -webkit-user-select:none;user-select:none}
+img{-webkit-user-drag:none}
+a[href^="mailto:"],#term-out,#cli{-webkit-user-select:text;user-select:text}
+::selection{background:#F3A6C6;color:#1E1B1F}
